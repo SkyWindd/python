@@ -1,0 +1,10 @@
+flask
+numpy
+pandas
+scikit-learn
+nltk
+torch
+transformers
+sentence-transformers
+joblib
+tqdm

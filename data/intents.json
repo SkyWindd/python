@@ -1,0 +1,28 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["xin chào", "chào bạn", "hello", "hi", "chàooo"],
+      "responses": [
+        "Xin chào bạn! Mình có thể hỗ trợ gì ạ?",
+        "Chào bạn, shop đang lắng nghe đây!"
+      ]
+    },
+    {
+      "tag": "shipping",
+      "patterns": ["phí ship", "giao hàng bao lâu", "ship bao nhiêu", "ship thế nào"],
+      "responses": [
+        "Shop ship toàn quốc, phí 20k – 30k tùy khu vực.",
+        "Thời gian giao hàng 1 - 3 ngày tùy tỉnh thành nhé!"
+      ]
+    },
+    {
+      "tag": "price",
+      "patterns": ["giá bao nhiêu", "sp này giá sao", "giá sp", "nhiêu tiền"],
+      "responses": [
+        "Bạn vui lòng cho mình tên sản phẩm, mình sẽ báo giá chính xác!",
+        "Mình có thể kiểm tra giá cho bạn, bạn muốn hỏi sản phẩm nào ạ?"
+      ]
+    }
+  ]
+}
